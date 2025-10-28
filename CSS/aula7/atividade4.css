@@ -1,0 +1,40 @@
+@charset "UTF-8";
+
+#produto1{
+    padding: 10px;
+   background-color: aqua;
+}
+
+#produto2{
+    padding: 10px;
+    background-color: rgb(8, 106, 145);
+}
+
+#produto3{
+    padding: 10px;
+    background-color: rgb(14, 154, 179);
+}
+
+#destaque{
+    background-color: black;
+    color: aquamarine;
+}
+
+#shein1{
+    background-color:rgb(3, 173, 173);
+    color: rgb(4, 255, 242);
+}
+
+#shein2{
+    background-color:rgb(3, 173, 173);
+    color: rgb(90, 139, 137);
+}
+
+#shein3{
+    background-color:rgb(3, 173, 173);
+    color: rgb(121, 224, 219);
+}
+
+#svai{
+    color: blue;
+}

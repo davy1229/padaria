@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade5 - gridareasproporcoes</title>
+    <style>
+        body {
+      margin: 0;                          
+      font-family: system-ui, sans-serif; 
+    }
+
+    .layout {
+      display: grid; 
+
+      grid-template-areas:
+        "h h"
+        "c a"
+        "f f";
+      grid-template-columns: 1fr 2fr;
+
+      gap: 12px;   
+      padding: 12px; 
+    }
+    header {
+      grid-area: h;
+      background: #111;   
+      color: #fff;        
+      padding: 12px;
+    }
+    main {
+      grid-area: c;
+      background: #f1f5f9;     
+      padding: 12px;
+      border-radius: 8px;      
+    }
+    aside {
+      grid-area: a;
+      background: #fff;                
+      border: 1px solid #e5e7eb;       
+      padding: 12px;
+      border-radius: 8px;
+    }
+    footer {
+      grid-area: f;
+      background: #111; 
+      color: #fff;
+      padding: 12px;
+    }
+    @media (max-width:700px) {
+      .layout {
+        grid-template-areas:
+          "h"
+          "c"
+          "a"
+          "f";
+        grid-template-columns: 1fr; 
+      }
+    }
+    </style>
+</head>
+<body>
+
+    <div class="layout">
+      <header>Header</header> 
+      <main>Conteúdo principal</main> 
+      <aside>Aside (lateral)</aside> 
+      <footer>Footer</footer> 
+    </div>
+  
+  
+  </body>
+</html>

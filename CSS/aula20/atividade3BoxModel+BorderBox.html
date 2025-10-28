@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade3 - BoxModel+BorderBox</title>
+    <style>
+        .content-box {
+          font-family: sans-serif;
+          background-color: rgb(114, 149, 202);
+          width: 260px;
+          border: 5px solid rgb(0, 132, 255);
+          padding: 50px;
+          margin: 20px;
+        }
+
+        .border-box{
+            
+            font-family: sans-serif;
+          background-color: rgb(114, 149, 202);
+          width: 200px;
+          border: 5px solid rgb(0, 132, 255);
+          padding: 50px;
+          margin: 20px;
+        }
+
+        #ativ3{
+            display:flex;
+            flex-wrap: nowrap;
+            gap: 100;
+        }
+        </style>
+</head>
+<body>
+    <div id="ativ3">
+        <div class="content-box"><strong>content-box</strong><br><br>Esta caixa mede 260px + padding +<br>
+        border (fica mais larga que 260px).</div>
+        <div class="border-box"><strong>border-box</strong><br><br>Aqui o total já é 260<br>
+        incluindo padding+border<br>(mais previsível)</div>
+    </div>
+</body>
+</html>

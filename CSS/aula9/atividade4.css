@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+.container {
+    display: grid;
+    grid-template-columns: 200px 1fr 200px; 
+    grid-template-rows: 60px 1fr 40px; 
+    grid-template-areas:
+      "header header header"
+      "nav main sidebar"
+      "footer footer footer";
+    gap: 10px;
+    height: 100vh;
+  }
+  
+  
+  .cabeça {
+    grid-area: header;
+    background: #35BFD4;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .nav {
+    grid-area: nav;
+    background: #4F7D96;
+    color: white;
+    padding: 10px;
+  }
+  
+  .main {
+    grid-area: main;
+    background: #AF9EAB;
+    padding: 20px;
+  }
+  
+  .aside {
+    grid-area: sidebar;
+    background: #F0D2D3;
+    padding: 10px;
+  }
+  
+  .footer {
+    grid-area: footer;
+    background: #a3b7eb;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  

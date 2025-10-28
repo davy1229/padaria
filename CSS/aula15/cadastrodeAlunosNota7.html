@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1909</title>
+</head>
+<body>
+    <script>
+const alunos = [
+    { nome: "Benhur", nota: 9.5 },
+    { nome: "Luizi", nota: 9.0 },
+    { nome: "Davivi", nota: 6 }
+    ];
+
+    alunos.forEach(aluno => {
+        if (aluno.nota > 7) {
+        console.log(`${aluno.nome} foi aprovado com nota ${aluno.nota}`);
+        } else {
+        console.log(`${aluno.nome} foi reprovado com nota ${aluno.nota}`);
+        }
+    });
+    </script>
+</body>
+</html>

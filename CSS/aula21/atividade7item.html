@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade7 - Lista de Itens</title>
+    <style>
+        li {
+            font-family: sans-serif;
+            list-style: disc;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <form id="item-form">
+        <input type="text" id="novoItem" placeholder="Novo Item" required>
+        <button type="submit">Adicionar</button>
+    </form>
+
+    <ul id="lista">
+    </ul>
+
+    <script>
+        function adicionarItem(event) {
+            event.preventDefault();
+
+            const input = document.getElementById("novoItem");
+            const texto = input.value.trim();
+
+            if(texto !== "") {
+                const li = document.createElement("li");
+                li.textContent = texto;
+
+                document.getElementById("lista").appendChild(li);
+                
+                input.value = "";
+                input.focus();
+            };
+        };
+
+        const itemForm = document.getElementById("item-form");
+        itemForm.addEventListener("submit", adicionarItem);
+    </script>
+</body>
+</html>

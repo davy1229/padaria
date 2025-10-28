@@ -1,0 +1,16 @@
+.pri { text-align: left;}
+.Sec { text-align: center;}
+.ter { text-align: right;}
+
+img {
+    display: block;
+    margin: 0 auto;
+  }
+
+  ul{text-align: right}
+
+  h2{ text-align: justify;}
+
+  .texto1 { text-align: center}
+  .texto2 { text-align: right;}
+  .texto3 { text-align: left}

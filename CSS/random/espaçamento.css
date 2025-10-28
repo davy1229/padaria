@@ -1,0 +1,9 @@
+@charset "UTF-8";
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: white;
+    margin: 0;
+}
+h1 { color: blue}
+p  { line-height: 3;}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade6 - NameEmail</title>
+    <style>
+          form {
+      max-width: 420px;            
+      margin: 20px auto;            
+      display: grid;                
+      gap: 12px;                    
+      font-family: system-ui;       
+    }
+    input, textarea, button {
+      padding: 10px;                
+      border: 1px solid #cbd5e1;    
+      border-radius: 8px;          
+    }
+    input:focus, textarea:focus {
+      outline: 2px solid #6366f1;   
+      border-color: #6366f1;        
+    }
+    input:invalid {
+      border-color: #ef4444;        
+    }
+    button[type="submit"] {
+      background: #111;            
+      color: #fff;                  
+      cursor: pointer;              
+    }
+    input[type="email"] {
+      background: #f8fafc;          
+    }
+    </style>
+</head>
+<body>
+    <form novalidate="">
+        
+        <input type="text" name="nome" placeholder="Seu nome" required="">
+    
+        
+        <input type="email" name="email" placeholder="Seu e-mail" required="">
+    
+        
+        <textarea name="msg" rows="4" placeholder="Mensagem"></textarea>
+    
+        
+        <button type="submit">Enviar</button>
+      </form>
+</body>
+</html>

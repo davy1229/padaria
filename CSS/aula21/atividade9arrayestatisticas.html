@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atividade9 - ArrayEstatisticas</title>
+</head>
+<body>
+    <script>
+        const numeros = [];
+        for (let i = 0; i < 5; i++) {
+            const entrada = prompt(`Digite o ${i + 1}º número:`);
+            numeros.push(Number(entrada));
+}
+
+const numerosCrescente = [...numeros].sort((a, b) => a - b);
+const numerosDecrescente = [...numeros].sort((a, b) => b - a);
+
+const menorNumero = numerosCrescente[0];
+const maiorNumero = numerosCrescente[numerosCrescente.length - 1];
+
+const soma = numeros.reduce((acumulador, atual) => acumulador + atual, 0);
+const media = soma / numeros.length;
+
+console.log("Números em ordem crescente:", numerosCrescente);
+console.log("Menor:", menorNumero);
+console.log("Maior:", maiorNumero);
+console.log("Média:", media.toFixed(2));
+    </script>
+</body>
+</html>

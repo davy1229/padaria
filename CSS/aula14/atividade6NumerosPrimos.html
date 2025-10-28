@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NumerosPrimos</title>
+</head>
+<body>
+    <script>
+    let numeroDig = parseInt(prompt("Digite um número:"));
+    let divisor = 2;
+    
+    while (divisor < numeroDig && numeroDig % divisor !== 0) {
+        divisor++;
+    }
+    
+    if (divisor === numeroDig) {
+        console.log("Número é Primo!");
+    } 
+    
+    else {
+        console.log("Número NÃO é Primo!");
+    }
+    </script>
+</body>
+</html>

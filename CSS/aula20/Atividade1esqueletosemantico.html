@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atividade1 -esqueletosemantico</title>  
+<link rel="stylesheet"> 
+<head> 
+    <style>
+        *, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+header, footer {
+  background: #111;
+  color: #fff;
+  padding: 12px;
+}
+
+nav {
+  background: #eee;
+  padding: 8px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+  padding: 16px;
+}
+
+article, section, aside {
+  background: #f9f9f9;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+@media (max-width: 700px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
+
+        </style>
+</head>
+<header>
+    <h1>Meu Site</h1>
+</header>
+<nav>
+  <a href="#">Inicio</a>
+  <a href="#">Sobre</a>
+</nav>
+<main>
+  <section>
+    <h2>Seção</h2>
+    <article>
+      <h3>Artigo</h3>
+      <p>Conteudo principal da pagina, organizado semanticamente</p>
+    </article>
+  </section>
+  <aside>
+    <h3>Aside</h3>
+    <p>Conteudo lateral: links, promoções, infos auxiliares.</p>
+  </aside>
+</main>
+<footer>@ 2025</footer>
+<body>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: rgb(71, 67, 67);
+    }
+    button{
+        background-color: aquamarine;
+        padding: 10px 20px;
+        font-size: 16px;
+        border: 1px solid black;   
+    }
+</style>
+<body>
+    <button>
+
+    </button>
+
+
+    <button type="button" onclick="alert('Coé, eu to numa linha, pô!');">Clica Aqui <br>"Inline"</button>
+
+    <script>
+        const buttoninterno = document.getElementById("btn-interno");
+        buttoninterno.addEventListener("click", () => {
+            alert("E aí? Eu sou da rua, do mundo.");
+        });
+    </script>
+
+
+</body>
+</html>

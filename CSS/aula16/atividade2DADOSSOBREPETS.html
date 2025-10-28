@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>cucuucucu</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <canvas id="grafico" width="300" height="300"></canvas>
+
+  <script>
+    const data = {
+      labels: ['Cães', 'Gatos', 'Pássaros'],
+      datasets: [{
+        data: [10, 20, 30],
+        backgroundColor: ['red', 'blue', 'green']
+      }]
+    };
+
+    new Chart(document.getElementById('grafico'), {
+      type: 'pie',
+      data: data
+    });
+  </script>
+</body>
+</html>
+

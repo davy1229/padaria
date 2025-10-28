@@ -1,0 +1,13 @@
+@charset "UTF-8";
+
+#alerta{
+    color: red;
+}
+
+#cor{
+    background-color: aquamarine;
+}
+
+#tamanho{
+    background-color: azure;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1809</title>
+</head>
+<body>
+    <script>
+        const alunos = [];
+    
+        let Benhur = {
+            nome: "Benhur",
+            idade: 16,
+            curso: "Engenheiro de Software"
+        };
+        let Luizi = {
+            nome: "Luizi",
+            idade: 15,
+            curso: "Fisioterapia"
+        };
+        let Davi = {
+            nome: "Davi",
+            idade: 15,
+            curso: "Engenheiro de Software"
+        };
+        alunos.push(Benhur, Luizi, Davi);
+    
+            console.log("Alunos:", alunos.length);
+        
+            for (let i = 0; i < alunos.length; i++) {
+                console.log("Aluno:", alunos[i].nome);
+            }
+        
+            let nomes = alunos.map(a => a.nome);
+            console.log("Luizi está na lista?", nomes.includes("Luizi"));
+        
+            alunos.shift();
+            console.log("Após remover o primeiro:", alunos);
+    </script>
+    
+</body>
+</html>
